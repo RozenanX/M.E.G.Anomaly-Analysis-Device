@@ -1,0 +1,30 @@
+# Local source archive
+/REPPO_OPEN-main*.zip
+
+# Temporary GitHub CLI download
+/tools/gh-release.json
+/tools/gh_*.zip
+/tools/gh-cli/
+
+# Build outputs and test caches
+**/.build/
+**/build/
+**/dist/
+**/__pycache__/
+**/*.py[cod]
+**/test-results/
+**/.build-log.txt
+
+# Local firmware secrets
+**/voice_secrets.h
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Editors and operating systems
+**/.idea/
+**/.vscode/
+**/.DS_Store
+**/Thumbs.db
+**/desktop.ini
